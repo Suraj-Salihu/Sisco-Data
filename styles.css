@@ -310,3 +310,145 @@ h1 { margin-bottom: 6px; color: #242b3b; font: 700 24px Manrope, sans-serif; let
   .chip-percent { left: 20%; }
   .promo-copy p { font-size: 8px; }
 }
+
+/* Reference-inspired monochrome, cream, and lime theme */
+:root {
+  --ink: #171916;
+  --muted: #777a72;
+  --line: #e5e5dc;
+  --lime: #c7dc3f;
+  --lime-bright: #d4ea55;
+  --lime-soft: #edf3c7;
+  --cream: #f4f3ed;
+  --charcoal: #20221f;
+  --purple: var(--lime);
+  --purple-dark: #aebf31;
+  --bg: var(--cream);
+}
+
+body { background: var(--cream); color: var(--ink); }
+.sidebar,
+.topbar,
+.metric-card,
+.service-card,
+.transactions-panel,
+.network-panel,
+.purchase-modal,
+.toast { background: #fff; }
+.sidebar,
+.topbar,
+.metric-card,
+.service-card,
+.transactions-panel,
+.network-panel,
+.referral-panel,
+.support-card,
+.purchase-modal { border-color: #e4e4da; }
+.brand { color: #171916; }
+.brand-light { color: #8a952e; }
+.brand-mark span { background: #bcd13a; }
+.brand-mark span:nth-child(2) { background: #d3e45f; }
+.brand-mark span:nth-child(3) { background: #e5ed9c; }
+.brand-mark span:nth-child(4) { background: #9dac2d; }
+.nav-link { color: #74786f; }
+.nav-link:hover { color: #4d551b; background: #f2f5df; }
+.nav-link.active { background: #edf3c7; color: #59651f; }
+.nav-icon { color: #9a9d94; }
+.nav-link.active .nav-icon { color: #697724; }
+.nav-badge,
+.support-icon,
+.avatar,
+.small-avatar,
+.eyebrow-dot,
+.modal-icon,
+.referral-icon { background: #edf3c7; color: #62701f; }
+.support-card,
+.referral-panel,
+.payment-summary { background: #f5f6ea; }
+.support-link,
+.text-button,
+.page-footer a:hover,
+.referral-panel button,
+.network-item:hover strong,
+.button-outline:hover,
+.modal-eyebrow { color: #697724; }
+.secure-pill span,
+.success-dot,
+.status-pill,
+.amount-credit { background: #edf3c7; color: #697724; }
+.secure-pill span { box-shadow: 0 0 0 3px #edf3c7; }
+.eyebrow-dot { background: #bcd13a; }
+.wave { color: #b2c53a; }
+.button-outline:hover { border-color: #b7c84a; }
+.plus { color: #697724; }
+.balance-card { background: linear-gradient(135deg,#20231f 0%,#30332e 58%,#464a3f 100%); box-shadow: 0 10px 24px #20221f1f; }
+.balance-label,
+.balance-kobo,
+.visibility-button,
+.balance-status,
+.balance-footer button { color: #dce68a; }
+.balance-status span { background: var(--lime-bright); }
+.balance-footer { border-top-color: #ffffff24; }
+.info-dot { border-color: #dce68a80; }
+.spend-icon,
+.data-service-icon,
+.data-table,
+.modal-icon,
+.chip-percent { background: #edf3c7; color: #657222; }
+.transaction-icon,
+.wallet-table,
+.status-pill { background: #edf3c7; }
+.metric-change { background: #edf3c7; color: #697724; }
+.mini-bars i { background: #dde5a8; }
+.mini-bars i:nth-child(3n) { background: #b3c642; }
+.mini-bars i:nth-child(8) { background: #8e9a31; }
+.promo-banner { background: linear-gradient(105deg,#171916 0%,#252821 55%,#34382e 100%); }
+.promo-tag,
+.promo-tag span,
+.promo-copy h2 span { color: #d6e76d; }
+.promo-copy p { color: #bfc2b6; }
+.promo-copy > button { background: var(--lime-bright); color: #24271b; }
+.art-orbit { border-color: #d7e87a21; }
+.art-glow { background: #c9df501f; }
+.art-phone { border-color: #e8edc6aa; background: linear-gradient(150deg,#fbfcf4,#e7ebb9); box-shadow: 0 12px 30px #11130e88; }
+.phone-screen { background: linear-gradient(155deg,#fafbf1,#edf1cc); color: #27291f; }
+.screen-signal,
+.screen-data span { color: #71802a; }
+.screen-buy,
+.chip-lightning { background: #bcd13a; color: #252919; }
+.chip-percent { box-shadow: 0 8px 18px #17191633; }
+.chip-lightning { border-color: #edf5ae80; }
+.promo-spark { color: #dbe87f; }
+.promo-dots i { background: #ffffff53; }
+.promo-dots i.selected { background: var(--lime-bright); }
+.service-card:hover { border-color: #c5d35f; box-shadow: 0 8px 18px #2c32110d; }
+.data-service-icon { background: #edf3c7; color: #657222; }
+.airtime-service-icon { background: #f4edca; color: #8d751b; }
+.electricity-service-icon { background: #f1f0d1; color: #8a8823; }
+.cable-service-icon { background: #e9eee4; color: #637158; }
+.table-head,
+.transaction-row,
+.network-item { border-color: #ecece3; }
+.airtime-table { background: #f4edca; color: #8d751b; }
+.wallet-table { background: #edf3c7; color: #697724; }
+.electricity-table { background: #f1f0d1; color: #77791f; }
+.status-pill { background: #edf3c7; color: #697724; }
+.demo-status { background: #f4edca; color: #80691b; }
+.mtn-logo { background: #e7ed9e; color: #35391d; }
+.airtel-logo { background: #f2e8d2; color: #8a3d2d; }
+.glo-logo { background: #edf3c7; color: #697724; }
+.nine-logo { background: #e5e9dd; color: #596352; }
+.referral-decoration { color: #b8c83b12; }
+.modal-backdrop { background: #17191680; }
+.modal-close { border-color: #e4e4da; }
+.purchase-modal select,
+.purchase-modal input,
+.input-with-prefix { border-color: #dedfd4; }
+.purchase-modal select:focus,
+.purchase-modal input:focus,
+.input-with-prefix:focus-within { border-color: #bdca52; box-shadow: 0 0 0 3px #c7dc3f1f; }
+.button-primary { background: var(--lime); color: #262918; box-shadow: 0 5px 12px #a9bc332e; }
+.button-primary:hover { background: var(--lime-bright); }
+.modal-footnote span,
+.toast-check { color: #697724; }
+.toast-check { background: #edf3c7; }
